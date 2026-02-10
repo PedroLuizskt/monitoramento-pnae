@@ -5,7 +5,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Parquet](https://img.shields.io/badge/Apache_Parquet-Big_Data-orange?style=for-the-badge)
 
-Este projeto consiste em um pipeline completo de Engenharia de Dados e *Business Intelligence* aplicado à gestão de políticas públicas. A plataforma consolida e analisa microdados do IBGE para monitorar a capilaridade de compras institucionais de alimentos em mais de 5.500 municípios brasileiros.
+Este projeto consiste em um pipeline completo de Engenharia de Dados e *Business Intelligence* aplicado à gestão de políticas públicas. A plataforma consolida e analisa microdados do IBGE para monitorar a capilaridade de compras institucionais de alimentos em mais de 5.500 municípios brasileiros. Acesso em: https://monitoramento-pnae-1.streamlit.app/
 
 ---
 
@@ -120,3 +120,4 @@ O desenvolvimento desta aplicação foi pautado em documentações oficiais e ca
 Especialista na interseção entre Geotecnologias, Inteligência de Dados, Agronegócio e formulação ou monitoramento de Políticas Públicas.
 
 [LinkedIn: Pedro Luiz Rodrigues Vaz de Melo](https://www.linkedin.com/in/pedro-luiz-rodrigues-vaz-de-melo)
+
